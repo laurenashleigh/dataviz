@@ -1,5 +1,30 @@
 # Changelog
 
+## [0.29.0](https://github.com/grafana/dataviz/compare/grafana-echarts-renderer/v0.28.0...grafana-echarts-renderer/v0.29.0) (2026-12-18)
+
+
+### 🎉 Features
+
+* **boxplot:** calculate the five values from raw values ([#1000](https://github.com/grafana/dataviz/issues/1000)) ([4e28d6c](https://github.com/grafana/dataviz/commit/4e28d6ca7808517e12c5582b5fabb5d43f682be4))
+* **boxplot:** outlier points and a mean marker ([#1069](https://github.com/grafana/dataviz/issues/1069)) ([98a2be9](https://github.com/grafana/dataviz/commit/98a2be9170d0f5a55f7fcd975667fe84258717ae))
+* **echarts:** add the Group width option to the cartesian panel ([#973](https://github.com/grafana/dataviz/issues/973)) ([fdf65ba](https://github.com/grafana/dataviz/commit/fdf65baedc3791e8eb112fa6f9ee0c7bf9934494))
+* **echarts:** add the X Axis field picker to the cartesian bar panel ([#966](https://github.com/grafana/dataviz/issues/966)) ([369e35a](https://github.com/grafana/dataviz/commit/369e35af0f5fd2d7a7ab1e8638667792be8f340e))
+* **echarts:** align the plots of the panels in a dashboard column ([#998](https://github.com/grafana/dataviz/issues/998)) ([07b96c5](https://github.com/grafana/dataviz/commit/07b96c5600ed05be0b806d3bb8cc5b38e9a7958d))
+* **echarts:** pan a y axis with a drag of its labels ([#994](https://github.com/grafana/dataviz/issues/994)) ([d940708](https://github.com/grafana/dataviz/commit/d940708ed5eae5799ffa6da32817a8fa928f90d2))
+* **echarts:** shared crosshair and shared tooltip between panels ([#893](https://github.com/grafana/dataviz/issues/893)) ([b199751](https://github.com/grafana/dataviz/commit/b19975185ab55d411d74aaa205be9d1a1c5f215d))
+* **histogram:** draw Gradient mode Scheme on the count axis ([#1060](https://github.com/grafana/dataviz/issues/1060)) ([3d45583](https://github.com/grafana/dataviz/commit/3d4558362f59781b7fc488383e7cbdf2ecf5e9ec))
+* **renderer:** write the presets of each chart to chart-options.json ([e37fbee](https://github.com/grafana/dataviz/commit/e37fbee9b7cea9ffe7c1215af34253ff6fac6ac3))
+* **renderer:** write the presets of each chart to chart-options.json ([#748](https://github.com/grafana/dataviz/issues/748)) ([e45f041](https://github.com/grafana/dataviz/commit/e45f04176845d8277aa013ed570e9b8a2fd868d7))
+* **timeline:** page size option (pagination) for State timeline and Status history ([#1070](https://github.com/grafana/dataviz/issues/1070)) ([e91c32a](https://github.com/grafana/dataviz/commit/e91c32a0331bcfc2a82cd4682b3ec8e3eb1151ac))
+
+
+### 🐛 Bug Fixes
+
+* **cursor-sync:** clear the pointer after a touch ends ([#1077](https://github.com/grafana/dataviz/issues/1077)) ([4f215a1](https://github.com/grafana/dataviz/commit/4f215a12d304ff5fec38640ff7bdf39ed8ef010b))
+* **histogram:** pad the count axis above the highest bar, as core ([#1061](https://github.com/grafana/dataviz/issues/1061)) ([10a1f54](https://github.com/grafana/dataviz/commit/10a1f543d3a6c274cde2b9ba4255b65af796b76f))
+* **legend:** draw a right legend inline when it moves below the plot ([#1075](https://github.com/grafana/dataviz/issues/1075)) ([16807c7](https://github.com/grafana/dataviz/commit/16807c767e48111547cb3f84442c75ef8869549e))
+* **renderer:** leave out a preset that needs a hidden option, and test the preset guards ([#748](https://github.com/grafana/dataviz/issues/748)) ([a76ea05](https://github.com/grafana/dataviz/commit/a76ea05211d85ac668b41bfda93569964814e827))
+
 ## [0.28.0](https://github.com/grafana/dataviz/compare/grafana-echarts-renderer/v0.27.0...grafana-echarts-renderer/v0.28.0) (2026-12-16)
 
 
